@@ -1,0 +1,38 @@
+{
+  "channel": "RETRO NEWS",
+  "date": "10 NOV 2026",
+  "intro": "Good evening. Here are today's top five stories.",
+  "outro": "That's the news. Good night, and stay curious.",
+  "stories": [
+    {
+      "headline": "SAMPLE: City opens new metro line",
+      "summary": "The 12 km line is expected to cut average commute times by a third.",
+      "narration": "A new twelve kilometre metro line opens today, and officials say it could cut commute times by a third.",
+      "source": "Sample Daily"
+    },
+    {
+      "headline": "SAMPLE: Central bank holds rates",
+      "summary": "Policy makers cite steady inflation and cautious global growth.",
+      "narration": "The central bank held interest rates steady, pointing to stable inflation and a cautious global outlook.",
+      "source": "Sample Times"
+    },
+    {
+      "headline": "SAMPLE: Record monsoon crop forecast",
+      "summary": "Farm output may hit a new high after well-spread rainfall.",
+      "narration": "Farm output is forecast to hit a record high this season after evenly spread monsoon rainfall.",
+      "source": "Sample Herald"
+    },
+    {
+      "headline": "SAMPLE: Tech firm unveils chip",
+      "summary": "The new processor promises faster AI at lower power draw.",
+      "narration": "A major tech firm unveiled a new chip that promises faster AI performance at lower power use.",
+      "source": "Sample Tribune"
+    },
+    {
+      "headline": "SAMPLE: National team wins final",
+      "summary": "A last-minute goal sealed the championship before a packed stadium.",
+      "narration": "The national team won the final with a last minute goal in front of a packed stadium.",
+      "source": "Sample Sports"
+    }
+  ]
+}

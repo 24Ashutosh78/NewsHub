@@ -1,0 +1,14 @@
+news.db
+token.json
+client_secret.json
+.tg_offset
+out/
+logs/
+VideoHub/
+__pycache__/
+1.txt
+run_daily.ps1
+install_schedule.ps1
+.env
+pipeline.py
+config.py
